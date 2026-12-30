@@ -773,6 +773,7 @@
         wishCtx.fillStyle = "#ffcf83";
         wishCtx.beginPath();
         for (const point of wish.points) {
+          wishCtx.moveTo(point.x + point.size * 2.5, point.y);
           wishCtx.arc(point.x, point.y, point.size * 2.5, 0, Math.PI * 2);
         }
         wishCtx.fill();
@@ -780,6 +781,7 @@
         wishCtx.fillStyle = "#fff2c8";
         wishCtx.beginPath();
         for (const point of wish.points) {
+          wishCtx.moveTo(point.x + point.size, point.y);
           wishCtx.arc(point.x, point.y, point.size, 0, Math.PI * 2);
         }
         wishCtx.fill();
